@@ -1,0 +1,42 @@
+Mansi Yadav
+9930432393 | maanssii320@gmail.com | LinkedIn | GitHub
+Professional Summary
+Third-year Artificial Intelligence and Data Science student with hands-on experience in Python, Machine Learning, Deep
+Learning, and Generative AI. Experienced in developing AI-powered applications, including multi-agent research systems
+and intelligent meeting assistants, using LLMs, LangChain, and AI-driven workflows. Aspiring AI Engineer focused on
+building practical, scalable AI solutions.
+Education
+Thakur College of Engineering and Technology
+Mumbai, Maharashtra
+Bachelor of Technology (B.Tech) in Artificial Intelligence and Data Science | CGPA: 9.20
+Sep. 2024 – June 2028
+Projects
+Multi-Agent Research System | GitHub | Deployed
+Tools: Python, LangChain, Groq, Tavily, BeautifulSoup
+• Developed an AI-powered multi-agent system that generates structured research papers from user-provided topics by
+automating web research and information synthesis.
+• Built a Tavily-powered Search Agent and a Research Writer Agent to analyze retrieved sources and produce
+comprehensive reports with source references.
+• Integrated BeautifulSoup web scraping to extract relevant content from selected URLs and provide contextual
+information for LLM-powered research generation.
+MeetMind AI – AI-Powered Meeting Assistant | GitHub | Deployed
+Tools: Python, Whisper, Sarvam AI, Groq, FFmpeg, Pydub, YouTube Audio API
+• Developed an AI-powered assistant that processes audio files and YouTube videos to generate transcripts and
+structured meeting summaries.
+• Implemented multilingual speech recognition using Whisper for English and Sarvam AI for Hindi transcription,
+enabling language-specific audio processing.
+• Integrated YouTube audio extraction with audio processing through FFmpeg and Pydub to support transcription of
+video-based content.
+• Automated meeting summarization and information extraction with LLMs to generate concise summaries, key points,
+and actionable insights.
+Technical Skills
+Programming Languages: Python, C, C++
+Machine Learning: Machine Learning, Deep Learning
+Generative AI: Generative AI, Large Language Models (LLMs), LangChain, Multi-Agent Systems
+Libraries & Frameworks: NumPy, Pandas, Scikit-learn, TensorFlow
+Tools & Platforms: Git, GitHub, VS Code
+Awards & Achievements
+• Participated in multiple hackathons, collaborating with teams to develop innovative technology-driven solutions.
+• Actively contributed to college events and extracurricular activities, supporting event coordination and execution.
+• Organized a college hackathon, contributing to event planning, coordination, and participant engagement.
+
